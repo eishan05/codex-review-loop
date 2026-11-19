@@ -4,6 +4,8 @@ A [Claude Code skill](https://docs.anthropic.com/en/docs/claude-code/skills) tha
 
 Claude Code implements. Codex reviews. Fixes get applied. Codex re-reviews. Repeat until clean (max 3 iterations).
 
+Write-up: [Using Claude Code and Codex together](https://www.eishanlawrence.com/blog/claude-and-codex-together).
+
 ## How It Works
 
 ```
